@@ -1,0 +1,22 @@
+Type,Text,Characters,Limit
+Headline,Stand Mixer Repair By Post,26,30
+Headline,Not Finished. Just Off.,23,30
+Headline,"£96, Agreed First",17,30
+Headline,12 Months Guarantee,19,30
+Headline,Box And Courier Included,24,30
+Headline,Mixer Grinding Or Leaking?,26,30
+Headline,"Repaired, Tested, Returned",26,30
+Headline,No Fix? Your £96 Back,21,30
+Headline,One Price. No Surprises.,24,30
+Headline,Mixer Stopped Working?,22,30
+Headline,Tested With A Full Bowl,23,30
+Headline,Book Your Mixer Repair,22,30
+Headline,Parts And Labour Included,25,30
+Headline,We Send The Box,15,30
+Headline,Keep The Mixer You Like,23,30
+Description,"£96 covers parts, labour, the box and courier both ways. Agreed before you post it.",83,90
+Description,"Repaired in our workshop, run with a full bowl and guaranteed for 12 months.",76,90
+Description,"If we cannot repair your stand mixer, you get the £96 back. No small print.",75,90
+Description,"Grinding, leaking or stopped? Tell us what you notice. We send a box and do the rest.",85,90
+Path,mixer,5,15
+Path,repair,6,15
