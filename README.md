@@ -45,7 +45,7 @@ The name, logo and guideline are in the [brand identity sample](https://github.c
 
 ## Want this for your business?
 
-[Send a project brief](https://www.sanwarhshuvo.com/contact-us/) with your website link, your 90-day goal and what stands in the way. The finished work is a message, the content and ads to carry it, and a test budget with clear stop rules.
+[Message me on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/) with your website link, your 90-day goal and what stands in the way. The finished work is a message, the content and ads to carry it, and a test budget with clear stop rules.
 
 ## License and contact
 
